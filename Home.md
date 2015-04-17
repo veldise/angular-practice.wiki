@@ -36,6 +36,8 @@ Welcome to the angular-practice wiki!
 
 ## part 5
 * [미물의 개발 세상 - AngularJS 사용하면서 정리한 것들](http://www.mimul.com/pebble/default/2014/09/14/1410669616494.html)
+* [hello world - JavaScript 표준을 위한 움직임: CommonJS와 AMD](http://helloworld.naver.com/helloworld/textyle/12864)
+* [Github - JavaScript 코딩 컨벤션](https://github.com/veldise/js-examples/wiki/JavaScript-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [Github - Angular Hint](https://github.com/angular/angular-hint)
 
 (File): [AngularJS 교육 5차.pptx](files/AngularJS_05.pptx)
